@@ -203,14 +203,7 @@ export default function projects() {
                 img={proj1}
               />
             </div>
-            <div className='col-span-12 md:col-span-6'>
-              <Project
-                title='موقع وردبريس لشركة افاق للأوقاف'
-                link='https://alawqaf.sa/'
-                type='موقع'
-                img={alwaqf}
-              />
-            </div>
+          
           </div>
         </Layout>
       </main>
