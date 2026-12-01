@@ -203,7 +203,7 @@ export default function projects() {
                 img={proj1}
               />
             </div>
-              </div>
+          </div>
         </Layout>
       </main>
     </>
